@@ -142,10 +142,6 @@ Joveo_Assignment/
 |-- tools/
 |   |-- adzuna_tool.py         # Adzuna API integration
 |
-|-- tests/
-|   |-- test_edge_cases.py
-|   |-- test_graph.py
-|   |-- test_salary.py
 |
 |-- samples/
 |   |-- clear_run/             # Example completed run
@@ -167,7 +163,7 @@ Joveo_Assignment/
 
 ### Requirements
 
-- Python 3.10 or later.
+- Python 3.12 
 - A Gemini API key.
 - Adzuna API application ID and key.
 - Internet access for API requests.
@@ -248,13 +244,7 @@ Each example includes a Markdown report, JSON report and run details.
 
 These examples help users understand the expected output without making a new API request.
 
-## Testing
 
-Run the automated tests using:
-
-```bash
-pytest -q
-```
 
 The test suite includes graph workflow checks, salary calculations and edge cases.
 
