@@ -135,9 +135,7 @@ Joveo_Assignment/
 |-- services/
 |   |-- job_cleaner.py         # Job-data cleaning
 |   |-- deduplicator.py        # Duplicate removal
-|   |-- salary_analyzer.py     # Salary analysis support
-|   |-- skill_analyzer.py      # Skill analysis support
-|   |-- market_scorer.py       # Market scoring support
+|   
 |
 |-- tools/
 |   |-- adzuna_tool.py         # Adzuna API integration
