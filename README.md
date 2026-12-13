@@ -93,6 +93,19 @@ The application generates:
 - `run_details.json` - technical information about the run.
 
 The application also uses SQLite for workflow checkpoints and saved hiring preferences.
+### 9. Long-Term Memory Using LangGraph Store
+
+The application uses LangGraph's SQLite Store to maintain information across independent workflow runs.
+
+It remembers:
+- User preferences such as currency, seniority, work mode and employment type.
+- Recent job searches.
+- Hiring preferences associated with specific role and location combinations.
+- Run counts and timestamps for saved hiring preferences.
+
+The SQLite Store is separate from the SQLite checkpointer. The checkpointer manages workflow state, while the Store maintains reusable information across different runs.
+
+Saved preferences are retrieved when a user starts another search, reducing the need to enter the same information repeatedly.
 
 ## Technology Stack
 
