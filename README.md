@@ -1,4 +1,4 @@
-# Joveo Talent Market Scout
+﻿# Joveo Talent Market Scout
 
 ## Overview
 
@@ -16,6 +16,10 @@ The report helps answer questions such as:
 - What job title and salary range could be considered when planning the role?
 
 The application is built with Python, Streamlit, LangGraph, Gemini and the Adzuna Jobs API.
+
+## Live Demo
+
+Try the deployed application here: https://joveo-assignment-611d.onrender.com
 
 ## Main Features
 
@@ -270,3 +274,4 @@ The test suite includes graph workflow checks, salary calculations and edge case
 The goal of Joveo Talent Market Scout is to make early hiring research easier to understand and more evidence-based.
 
 Instead of manually checking many job postings, a recruiter can provide a hiring request, review the search plan and receive a structured summary of the available market information.
+
