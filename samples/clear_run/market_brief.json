@@ -1,0 +1,113 @@
+{
+    "role": "AI Engineer",
+    "location": "India",
+    "currency": "INR",
+    "summary": "Adzuna reported 850 matching AI Engineer postings in India. 398 postings were analysed. Most requested skills: Generative AI, Machine Learning, LLM. No usable salary information was disclosed.",
+    "total_postings_found": 850,
+    "relevant_postings_analysed": 398,
+    "employers": [
+        "PricewaterhouseCoopers",
+        "Officeworks",
+        "UnitedHealth Group",
+        "CGI",
+        "Teradata",
+        "Palo Alto Networks",
+        "Jobgether",
+        "Accenture",
+        "EY",
+        "Dell Technologies"
+    ],
+    "salary": {
+        "currency": "INR",
+        "period": "unknown",
+        "minimum": null,
+        "percentile_25": null,
+        "median": null,
+        "percentile_75": null,
+        "maximum": null,
+        "disclosed_postings": 0,
+        "total_postings": 398,
+        "disclosure_percentage": 0.0,
+        "excluded_salary_records": 30
+    },
+    "insights": [
+        {
+            "category": "Demand",
+            "finding": "398 of 398 dated postings are from the last 30 days; 135 from the last 7.",
+            "confidence": "High",
+            "evidence_count": 398,
+            "explanation": "Counted from the posting dates."
+        },
+        {
+            "category": "Skills",
+            "finding": "Generative AI appears in 60 of 398 postings.",
+            "confidence": "High",
+            "evidence_count": 60,
+            "explanation": "Each skill is counted once per posting."
+        },
+        {
+            "category": "Skills",
+            "finding": "Machine Learning appears in 46 of 398 postings.",
+            "confidence": "High",
+            "evidence_count": 46,
+            "explanation": "Each skill is counted once per posting."
+        },
+        {
+            "category": "Skills",
+            "finding": "LLM appears in 44 of 398 postings.",
+            "confidence": "High",
+            "evidence_count": 44,
+            "explanation": "Each skill is counted once per posting."
+        },
+        {
+            "category": "Employers",
+            "finding": "PricewaterhouseCoopers has the most postings (12 of 398).",
+            "confidence": "Medium",
+            "evidence_count": 12,
+            "explanation": "Counted by company name."
+        },
+        {
+            "category": "Salary",
+            "finding": "No usable salary was disclosed.",
+            "confidence": "Low",
+            "evidence_count": 0,
+            "explanation": "A pay range cannot be calculated."
+        }
+    ],
+    "recommendations": {
+        "suggested_job_title": "Senior AI Engineer",
+        "suggested_salary_min": null,
+        "suggested_salary_max": null,
+        "currency": "INR",
+        "salary_period": "unknown",
+        "top_skills": [
+            "Generative AI",
+            "Machine Learning",
+            "LLM",
+            "Python",
+            "Azure"
+        ],
+        "explanation": "No salary band is suggested: only 0 postings disclosed pay, and at least 5 are needed."
+    },
+    "hiring_outlook": "Competitive",
+    "outlook_reason": "There are 850 matching AI Engineer postings reported by Adzuna with multiple major employers seeking this profile.",
+    "run_notes": [
+        "No clarifying questions were needed.",
+        "Searched 'Senior AI Engineer' in the whole country, last 30 days.",
+        "Searched 'Senior GenAI Engineer' in the whole country, last 30 days.",
+        "Searched 'Senior Machine Learning Engineer' in the whole country, last 30 days.",
+        "Searched 'AI/ML Engineer' in the whole country, last 30 days.",
+        "Unique postings analysed: 398.",
+        "Assumption: Seniority: Senior",
+        "Assumption: Work mode: onsite",
+        "Assumption: Skills: RAG, LLMs, PEFT, Langchain, Langgraph",
+        "Assumption: Location: India",
+        "Salary currency and pay period are used only when supplied by Adzuna; missing values are not inferred."
+    ],
+    "limitations": [
+        "30 salary records were excluded because of incomplete, invalid, mismatched, implausible, or different-period data.",
+        "No valid salary records were available for statistical analysis.",
+        "Adzuna returns shortened job descriptions, so some skills are missed."
+    ],
+    "salary_evidence": []
+}

@@ -1,0 +1,110 @@
+{
+    "role": "Engineer",
+    "location": "United States",
+    "currency": "USD",
+    "summary": "Adzuna reported 393 matching Engineer postings in United States. 428 postings were analysed. Most requested skills: Machine Learning, AWS, Generative AI. No usable salary information was disclosed.",
+    "total_postings_found": 393,
+    "relevant_postings_analysed": 428,
+    "employers": [
+        "Accenture",
+        "EY",
+        "Deloitte",
+        "EPAM Systems",
+        "Amazon",
+        "Oracle",
+        "Google",
+        "Elevance Health",
+        "SpaceX",
+        "M&T Bank"
+    ],
+    "salary": {
+        "currency": "USD",
+        "period": "unknown",
+        "minimum": null,
+        "percentile_25": null,
+        "median": null,
+        "percentile_75": null,
+        "maximum": null,
+        "disclosed_postings": 0,
+        "total_postings": 428,
+        "disclosure_percentage": 0.0,
+        "excluded_salary_records": 58
+    },
+    "insights": [
+        {
+            "category": "Demand",
+            "finding": "428 of 428 dated postings are from the last 30 days; 112 from the last 7.",
+            "confidence": "High",
+            "evidence_count": 428,
+            "explanation": "Counted from the posting dates."
+        },
+        {
+            "category": "Skills",
+            "finding": "Machine Learning appears in 96 of 428 postings.",
+            "confidence": "High",
+            "evidence_count": 96,
+            "explanation": "Each skill is counted once per posting."
+        },
+        {
+            "category": "Skills",
+            "finding": "AWS appears in 20 of 428 postings.",
+            "confidence": "High",
+            "evidence_count": 20,
+            "explanation": "Each skill is counted once per posting."
+        },
+        {
+            "category": "Skills",
+            "finding": "Generative AI appears in 12 of 428 postings.",
+            "confidence": "Medium",
+            "evidence_count": 12,
+            "explanation": "Each skill is counted once per posting."
+        },
+        {
+            "category": "Employers",
+            "finding": "Accenture has the most postings (108 of 428).",
+            "confidence": "High",
+            "evidence_count": 108,
+            "explanation": "Counted by company name."
+        },
+        {
+            "category": "Salary",
+            "finding": "No usable salary was disclosed.",
+            "confidence": "Low",
+            "evidence_count": 0,
+            "explanation": "A pay range cannot be calculated."
+        }
+    ],
+    "recommendations": {
+        "suggested_job_title": "Lead Forward Deployed Engineer",
+        "suggested_salary_min": null,
+        "suggested_salary_max": null,
+        "currency": "USD",
+        "salary_period": "unknown",
+        "top_skills": [
+            "Machine Learning",
+            "AWS",
+            "Generative AI",
+            "Azure",
+            "Python"
+        ],
+        "explanation": "No salary band is suggested: only 0 postings disclosed pay, and at least 5 are needed."
+    },
+    "hiring_outlook": "Competitive",
+    "outlook_reason": "With 393 matching Engineer postings and multiple major employers actively hiring, many organizations are pursuing the same talent pool.",
+    "run_notes": [
+        "Asked: What specific engineering discipline or role are you looking for, such as Software Engineer, Mechanical Engineer, or Civil Engineer? Answer: Foward Deployement Engineer",
+        "Searched 'Senior Forward Deployed Software Engineer' in the whole country, last 30 days.",
+        "Searched 'Lead Forward Deployed Engineer' in the whole country, last 30 days.",
+        "Searched 'Principal Forward Deployment Engineer' in the whole country, last 30 days.",
+        "Unique postings analysed: 428.",
+        "Assumption: Location is the United States",
+        "Assumption: Seniority is Lead",
+        "Salary currency and pay period are used only when supplied by Adzuna; missing values are not inferred."
+    ],
+    "limitations": [
+        "58 salary records were excluded because of incomplete, invalid, mismatched, implausible, or different-period data.",
+        "No valid salary records were available for statistical analysis.",
+        "Adzuna returns shortened job descriptions, so some skills are missed."
+    ],
+    "salary_evidence": []
+}

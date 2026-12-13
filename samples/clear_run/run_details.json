@@ -1,0 +1,42 @@
+{
+    "sample_type": "clear_request",
+    "request": {
+        "role": "AI Engineer",
+        "location": "India",
+        "currency": "INR"
+    },
+    "clarification": {
+        "questions_asked": [],
+        "required": false
+    },
+    "search": {
+        "provider": "Adzuna",
+        "date_window": "last 30 days",
+        "search_queries": [
+            "Senior AI Engineer",
+            "Senior GenAI Engineer",
+            "Senior Machine Learning Engineer",
+            "AI/ML Engineer"
+        ],
+        "unique_postings_analysed": 398,
+        "api_reported_matching_postings": 850
+    },
+    "assumptions": {
+        "seniority": "Senior",
+        "work_mode": "onsite",
+        "skills": [
+            "RAG",
+            "LLMs",
+            "PEFT",
+            "Langchain",
+            "Langgraph"
+        ],
+        "location": "India"
+    },
+    "salary_handling": {
+        "disclosed_postings": 0,
+        "excluded_salary_records": 30,
+        "missing_salary_values_inferred": false
+    },
+    "data_note": "The supplied output reports 850 API matches and 398 analysed postings. These are retained as reported."
+}

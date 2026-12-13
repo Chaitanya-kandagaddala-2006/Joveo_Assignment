@@ -1,0 +1,36 @@
+{
+    "sample_type": "ambiguous_request",
+    "initial_request": {
+        "role": "Engineer",
+        "location": "United States",
+        "currency": "USD"
+    },
+    "clarification": {
+        "questions_asked": [
+            "What specific engineering discipline or role are you looking for, such as Software Engineer, Mechanical Engineer, or Civil Engineer?"
+        ],
+        "user_answer": "Foward Deployement Engineer",
+        "note": "The user's spelling is retained as supplied in the run note; the search queries use normalized role wording."
+    },
+    "search": {
+        "provider": "Adzuna",
+        "date_window": "last 30 days",
+        "search_queries": [
+            "Senior Forward Deployed Software Engineer",
+            "Lead Forward Deployed Engineer",
+            "Principal Forward Deployment Engineer"
+        ],
+        "unique_postings_analysed": 428,
+        "api_reported_matching_postings": 393
+    },
+    "assumptions": {
+        "location": "United States",
+        "seniority": "Lead"
+    },
+    "salary_handling": {
+        "disclosed_postings": 0,
+        "excluded_salary_records": 58,
+        "missing_salary_values_inferred": false
+    },
+    "data_note": "The supplied output reports 393 API matches and 428 analysed postings. These are retained as reported; confirm the different counts are expected before presenting this as validated market data."
+}
