@@ -1,0 +1,110 @@
+{
+    "role": "AI engineer",
+    "location": "Hyderabad",
+    "currency": "INR",
+    "summary": "Adzuna reported 521 matching AI engineer postings in Hyderabad. 412 postings were analysed. Most requested skills: Generative AI, LLM, Python. The median disclosed salary is INR 1,500,000, from 19 postings.",
+    "total_postings_found": 521,
+    "relevant_postings_analysed": 412,
+    "employers": [
+        "JPMorganChase",
+        "Teradata",
+        "UnitedHealth Group",
+        "Capgemini",
+        "Deloitte",
+        "ascendion",
+        "Techdome",
+        "The Vanguard Group",
+        "Amgen",
+        "Micron Technology"
+    ],
+    "salary": {
+        "currency": "INR",
+        "period": "year",
+        "minimum": 200000.0,
+        "percentile_25": 900000.0,
+        "median": 1500000.0,
+        "percentile_75": 2200000.0,
+        "maximum": 3600000.0,
+        "disclosed_postings": 19,
+        "total_postings": 412,
+        "disclosure_percentage": 4.61,
+        "excluded_salary_records": 1
+    },
+    "insights": [
+        {
+            "category": "Demand",
+            "finding": "412 of 412 dated postings are from the last 30 days; 164 are from the last 7.",
+            "confidence": "High",
+            "evidence_count": 412,
+            "explanation": "Counted from the posting dates."
+        },
+        {
+            "category": "Skills",
+            "finding": "Generative AI appears in 30 of 412 postings.",
+            "confidence": "High",
+            "evidence_count": 30,
+            "explanation": "Each skill is counted once per posting."
+        },
+        {
+            "category": "Skills",
+            "finding": "LLM appears in 29 of 412 postings.",
+            "confidence": "High",
+            "evidence_count": 29,
+            "explanation": "Each skill is counted once per posting."
+        },
+        {
+            "category": "Skills",
+            "finding": "Python appears in 23 of 412 postings.",
+            "confidence": "High",
+            "evidence_count": 23,
+            "explanation": "Each skill is counted once per posting."
+        },
+        {
+            "category": "Employers",
+            "finding": "JPMorganChase has the most postings (13 of 412).",
+            "confidence": "Medium",
+            "evidence_count": 13,
+            "explanation": "Counted by company name."
+        },
+        {
+            "category": "Salary",
+            "finding": "The median disclosed salary is INR 1,500,000 per year.",
+            "confidence": "Medium",
+            "evidence_count": 19,
+            "explanation": "4.61% of postings disclose pay."
+        }
+    ],
+    "recommendations": {
+        "suggested_job_title": "AI Engineer",
+        "suggested_salary_min": 900000.0,
+        "suggested_salary_max": 2200000.0,
+        "currency": "INR",
+        "salary_period": "year",
+        "top_skills": [
+            "Generative AI",
+            "LLM",
+            "Python",
+            "Azure",
+            "Machine Learning"
+        ],
+        "explanation": "The band is the middle 50% of 19 disclosed salaries."
+    },
+    "hiring_outlook": "Competitive",
+    "outlook_reason": "Adzuna reported 521 matching AI engineer postings in Hyderabad with 412 analysed, indicating strong employer demand for this profile.",
+    "run_notes": [
+        "No clarifying questions were needed.",
+        "Searched 'AI Engineer' in Hyderabad, last 30 days.",
+        "Searched 'LLM Engineer' in Hyderabad, last 30 days.",
+        "Searched 'Generative AI Engineer' in Hyderabad, last 30 days.",
+        "Searched 'Machine Learning Engineer' in Hyderabad, last 30 days.",
+        "Unique postings analysed: 412.",
+        "Assumption: Searching for AI engineer roles in Hyderabad, India",
+        "Assumption: Assuming proficiency in RAG, LLM, Fine-tuning, PEFT, and LangChain as part of the search criteria",
+        "Assumption: all seniority levels were included.",
+        "Assumption: Adzuna salary figures are yearly."
+    ],
+    "limitations": [
+        "1 salary records were excluded because of incomplete, invalid, mismatched, implausible, or different-period data.",
+        "Adzuna returns shortened job descriptions, so some skills are missed."
+    ]
+}

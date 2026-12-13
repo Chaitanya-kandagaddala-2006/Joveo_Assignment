@@ -1,0 +1,256 @@
+{
+    "run_id": "580904b4-fe57-496f-a2b6-d19ebe935090",
+    "request": {
+        "role": "Engineer",
+        "location": "India",
+        "seniority": null,
+        "work_mode": null,
+        "currency": "INR",
+        "employment_type": null,
+        "additional_details": null,
+        "target_postings": 400,
+        "country_code": "in"
+    },
+    "clarification_questions": [
+        {
+            "question": "What specific engineering discipline or role are you looking for, such as Software Engineer, Mechanical Engineer, or Civil Engineer?",
+            "reason": "The engineering discipline is too broad to effectively search for relevant job postings."
+        }
+    ],
+    "clarification_answers": {
+        "What specific engineering discipline or role are you looking for, such as Software Engineer, Mechanical Engineer, or Civil Engineer?": "Software Developer Engineer"
+    },
+    "assumptions": [
+        "Searching across general locations in India as the location was specified at the country level."
+    ],
+    "search_plan": {
+        "search_titles": [
+            "Software Developer Engineer",
+            "Software Engineer",
+            "Software Development Engineer",
+            "Developer"
+        ],
+        "location": "India",
+        "country_code": "in",
+        "date_range_days": 30,
+        "target_postings": 400,
+        "currency": "INR",
+        "approved": true,
+        "search_reasoning": "The search plan targets software developer and engineering roles across India based on the hiring request and user clarification, utilizing country code in and INR currency to gather a broad and relevant set of job postings."
+    },
+    "search_attempts": 1,
+    "search_metadata": [
+        {
+            "query": "Software Developer Engineer",
+            "location": "",
+            "max_days_old": 30,
+            "api_reported_matching_jobs": 3118,
+            "postings_received": 400,
+            "postings_normalized": 400,
+            "failed_records": 0,
+            "pages_fetched": 8
+        },
+        {
+            "query": "Software Engineer",
+            "location": "",
+            "max_days_old": 30,
+            "api_reported_matching_jobs": 9971,
+            "postings_received": 50,
+            "postings_normalized": 50,
+            "failed_records": 0,
+            "pages_fetched": 1
+        }
+    ],
+    "parallel_batch_analysis": {
+        "batches_processed": 5,
+        "postings_processed": 412,
+        "batch_summaries": [
+            {
+                "batch_index": 0,
+                "postings_processed": 100,
+                "employer_count": 58,
+                "top_skills": [
+                    {
+                        "skill": "AWS",
+                        "postings": 3
+                    },
+                    {
+                        "skill": "LLM",
+                        "postings": 3
+                    },
+                    {
+                        "skill": "Deep Learning",
+                        "postings": 2
+                    },
+                    {
+                        "skill": "Python",
+                        "postings": 1
+                    },
+                    {
+                        "skill": "ETL",
+                        "postings": 1
+                    },
+                    {
+                        "skill": "SQL",
+                        "postings": 1
+                    },
+                    {
+                        "skill": "Generative AI",
+                        "postings": 1
+                    },
+                    {
+                        "skill": "Java",
+                        "postings": 1
+                    },
+                    {
+                        "skill": "C++",
+                        "postings": 1
+                    }
+                ]
+            },
+            {
+                "batch_index": 1,
+                "postings_processed": 100,
+                "employer_count": 51,
+                "top_skills": [
+                    {
+                        "skill": "AWS",
+                        "postings": 5
+                    },
+                    {
+                        "skill": "Generative AI",
+                        "postings": 4
+                    },
+                    {
+                        "skill": "Machine Learning",
+                        "postings": 3
+                    },
+                    {
+                        "skill": "LLM",
+                        "postings": 3
+                    },
+                    {
+                        "skill": "Kubernetes",
+                        "postings": 2
+                    },
+                    {
+                        "skill": "Java",
+                        "postings": 2
+                    },
+                    {
+                        "skill": "Azure",
+                        "postings": 1
+                    },
+                    {
+                        "skill": "Communication",
+                        "postings": 1
+                    }
+                ]
+            },
+            {
+                "batch_index": 2,
+                "postings_processed": 100,
+                "employer_count": 24,
+                "top_skills": [
+                    {
+                        "skill": "AWS",
+                        "postings": 8
+                    },
+                    {
+                        "skill": "Generative AI",
+                        "postings": 3
+                    },
+                    {
+                        "skill": "Java",
+                        "postings": 3
+                    },
+                    {
+                        "skill": "Machine Learning",
+                        "postings": 1
+                    }
+                ]
+            },
+            {
+                "batch_index": 3,
+                "postings_processed": 100,
+                "employer_count": 55,
+                "top_skills": [
+                    {
+                        "skill": "Generative AI",
+                        "postings": 8
+                    },
+                    {
+                        "skill": "LLM",
+                        "postings": 8
+                    },
+                    {
+                        "skill": "Java",
+                        "postings": 5
+                    },
+                    {
+                        "skill": "Communication",
+                        "postings": 5
+                    },
+                    {
+                        "skill": "AWS",
+                        "postings": 4
+                    },
+                    {
+                        "skill": "C++",
+                        "postings": 4
+                    },
+                    {
+                        "skill": "Machine Learning",
+                        "postings": 2
+                    },
+                    {
+                        "skill": "Python",
+                        "postings": 2
+                    },
+                    {
+                        "skill": "SQL",
+                        "postings": 2
+                    },
+                    {
+                        "skill": "Data Visualization",
+                        "postings": 1
+                    }
+                ]
+            },
+            {
+                "batch_index": 4,
+                "postings_processed": 12,
+                "employer_count": 12,
+                "top_skills": [
+                    {
+                        "skill": "Data Visualization",
+                        "postings": 1
+                    },
+                    {
+                        "skill": "Machine Learning",
+                        "postings": 1
+                    },
+                    {
+                        "skill": "Java",
+                        "postings": 1
+                    }
+                ]
+            }
+        ]
+    },
+    "execution_log": [
+        "Adzuna search attempt 1 completed (2 titles, 9 pages).",
+        "Retrieved 450 normalized postings.",
+        "Unique postings accumulated: 412.",
+        "Prepared 412 postings into 5 parallel analysis batches.",
+        "Python validated and normalised job postings.",
+        "Python calculated employer and skill frequencies.",
+        "Python calculated validated salary statistics.",
+        "Gemini chose the title and hiring outlook."
+    ],
+    "errors": [],
+    "limitations": [
+        "6 salary records were excluded because of incomplete, invalid, mismatched, implausible, or different-period data.",
+        "Adzuna returns shortened job descriptions, so some skills are missed."
+    ]
+}

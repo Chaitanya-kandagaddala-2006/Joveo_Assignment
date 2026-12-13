@@ -1,0 +1,47 @@
+﻿[
+  {
+    "job_id": "MOCK001",
+    "title": "Data Analyst",
+    "company": "Sample Technologies",
+    "location": "Bangalore, India",
+    "description": "Python SQL Excel Power BI data visualization statistics",
+    "job_url": null,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": "INR",
+    "salary_period": null,
+    "posted_date": "2026-12-01T10:00:00+00:00",
+    "skills": ["Python", "SQL", "Excel", "Power BI", "Statistics"],
+    "source": "synthetic_test_data"
+  },
+  {
+    "job_id": "MOCK002",
+    "title": "Junior Data Analyst",
+    "company": "Example Analytics",
+    "location": "Bangalore, India",
+    "description": "SQL Python Pandas NumPy Tableau",
+    "job_url": null,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": "INR",
+    "salary_period": null,
+    "posted_date": "2026-12-02T10:00:00+00:00",
+    "skills": ["SQL", "Python", "Pandas", "NumPy", "Tableau"],
+    "source": "synthetic_test_data"
+  },
+  {
+    "job_id": "MOCK003",
+    "title": "Business Data Analyst",
+    "company": "Demo Consulting",
+    "location": "Hyderabad, India",
+    "description": "Excel SQL Power BI communication data visualization",
+    "job_url": null,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": "INR",
+    "salary_period": null,
+    "posted_date": "2026-12-03T10:00:00+00:00",
+    "skills": ["Excel", "SQL", "Power BI", "Communication"],
+    "source": "synthetic_test_data"
+  }
+]

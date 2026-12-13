@@ -1,0 +1,21 @@
+
+.env
+.venv/
+joveo_env/
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+data/cache/*
+data/exports/*
+*.log
+
+# Local runtime data and generated reports
+data/*.sqlite
+outputs/
+
+# Temporary patch and backup scripts
+*.before_api_salary_fix_*.py
+apply_api_salary_fix.py
